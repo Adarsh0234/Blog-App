@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <div class="brand">
+      <span class="brand-icon"><i class="fas fa-feather-alt"></i></span>
+      <div>
+        <h1>My Blog</h1>
+        <p class="brand-tag">Write, share, and inspire with every post.</p>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button class="hamburger" id="hamburger" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    </div>
+
+    <nav id="nav-menu" class="nav-menu">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+      </button>
+      <a href="#home">Home</a>
+      <a href="#posts-section">Posts</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Blog Dashboard</span>
+        <h2>Create beautiful posts in seconds</h2>
+        <p>Capture ideas, publish updates, and manage your blog from a stylish, responsive workspace.</p>
+        <div class="hero-stats">
+          <article>
+            <strong id="post-count">0</strong>
+            <span>Posts saved</span>
+          </article>
+          <article>
+            <strong>Instant</strong>
+            <span>Local storage support</span>
+          </article>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <div>
+            <p>New Post</p>
+            <h3>Ready to publish?</h3>
+          </div>
+          <span class="hero-badge">Fast & simple</span>
+        </div>
+        <form id="post-form" class="post-form">
+          <label for="title">Title</label>
+          <input type="text" id="title" placeholder="Write your title here" required>
+          <label for="content">Content</label>
+          <textarea id="content" placeholder="Type your story..." required></textarea>
+          <div class="form-actions">
+            <button type="submit"><i class="fas fa-plus"></i> Publish Post</button>
+            <button type="button" id="clear-posts" class="ghost"><i class="fas fa-trash-alt"></i> Clear All</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="posts-section" class="container posts-section">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Latest Activity</span>
+        <h2>Latest Posts</h2>
+      </div>
+      <p class="section-copy">Manage your posts, delete anything you no longer need, and keep your blog fresh.</p>
+    </div>
+    <div id="posts" class="posts-grid"></div>
+    <div id="empty-state" class="empty-state hidden">
+      <i class="fas fa-feather-alt"></i>
+      <h3>No posts yet</h3>
+      <p>Create your first blog entry using the form above to get started.</p>
+    </div>
+  </section>
+
+  <section id="about" class="container info-section">
+    <div class="info-card">
+      <h2>About this App</h2>
+      <p>This simple blog app is designed for quick idea capture and easy management. Everything saves locally, so your posts stay available on this device.</p>
+    </div>
+    <div class="info-card accent">
+      <h2>Better UX</h2>
+      <p>Responsive layout, modern glass cards, and thoughtful animations make publishing new content feel smooth and effortless.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="container contact-section">
+    <div class="contact-card">
+      <h2>Contact</h2>
+      <p>Have an idea for a feature? Reach out and keep your writing flow going.</p>
+      <a href="mailto:adarshkumartiwary8@gmail.com">adarshkumartiwary8@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>&copy; 2026 My Blog. Built for a smoother writing experience.</p>
+    <p>Made with <span class="heart">♥</span> for storytellers.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
