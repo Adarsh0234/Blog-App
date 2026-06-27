@@ -23,3 +23,5 @@ A simple blog web app built with HTML, CSS, and JavaScript.
 ## Notes
 
 This app is intended as a beginner-friendly project and does not include backend storage. Posts are stored only in the current browser session.
+
+link :- https://writerverse.netlify.app/
